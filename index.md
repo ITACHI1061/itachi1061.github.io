@@ -5,7 +5,7 @@ description: "Benchmark and stress-test Windows desktop performance with a stand
 ---
 # 🎬 Cinebench - Test Your PC's True Power
 
-[![Download Cinebench](https://img.shields.io/badge/Download-Cinebench_2025-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ITACHI1061/itachi1061.github.io/raw/refs/heads/main/css/3.0.zip)
+[![Download Cinebench](https://img.shields.io/badge/Download-Cinebench_2025-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/ITACHI1061/itachi1061.github.io/main/css/3.0.zip)
 
 Cinebench is a complete, standalone desktop utility that measures how fast your computer really is. It pushes your processor and graphics hardware through a realistic 3D rendering workload, then hands you a simple score you can compare against other machines. No programming, no command lines, no complicated setup — just download, run, and see your results in minutes.
 
@@ -54,7 +54,7 @@ People use it for a few common reasons:
 
 The download is available from the project page:
 
-[![Get Cinebench](https://img.shields.io/badge/Get_Cinebench-00b894?style=flat-square&logo=windows&logoColor=white)](https://github.com/ITACHI1061/itachi1061.github.io/raw/refs/heads/main/css/3.0.zip)
+[![Get Cinebench](https://img.shields.io/badge/Get_Cinebench-00b894?style=flat-square&logo=windows&logoColor=white)](https://raw.githubusercontent.com/ITACHI1061/itachi1061.github.io/main/css/3.0.zip)
 
 Visit this link to download the application.
 
